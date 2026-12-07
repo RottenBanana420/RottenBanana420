@@ -15,6 +15,8 @@ I build retrieval and data systems in Python: RAG pipelines, multi-agent setups,
 ## Projects
 
 <!-- PROJECTS:START -->
+- **[fm26-editing](https://github.com/RottenBanana420/fm26-editing)**: Paused leisure project: a small macOS live memory editor for my own FM26 single-player career. Not maintained.  
+  <sub>Python · updated 2026-12-06</sub>
 - **[jobright-outreach-agent](https://github.com/RottenBanana420/jobright-outreach-agent)**: Claude Code agent that drafts personalized follow-up emails for the jobs you applied to on Jobright, and sends only the ones you approve  
   <sub>Python · updated 2026-11-14</sub>
 - **[hermes-crunch-radar](https://github.com/RottenBanana420/hermes-crunch-radar)**: Crunch Radar: a Hermes skill that tells students when to start, warns about crunch weeks, tracks grace days and learns estimate bias  
