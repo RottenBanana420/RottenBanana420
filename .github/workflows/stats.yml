@@ -22,7 +22,7 @@ jobs:
       # totals end up in the SVGs, never repo names. fail_on_error stops an API
       # failure from overwriting a good card with an error card.
       - name: Stats card
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&show=reviews&theme=github_dark
@@ -32,7 +32,7 @@ jobs:
           token: ${{ secrets.PAT }}
 
       - name: Top languages card
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: top-langs
           options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&theme=github_dark
