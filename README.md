@@ -15,6 +15,8 @@ I build retrieval and data systems in Python: RAG pipelines, multi-agent setups,
 ## Projects
 
 <!-- PROJECTS:START -->
+- **[adaptive-learning-tutor](https://github.com/RottenBanana420/adaptive-learning-tutor)**: Agent skill that teaches at the depth you ask for: direct answers, structured study, quizzes and resumable progress  
+  <sub>updated 2026-12-13</sub>
 - **[fm26-editing](https://github.com/RottenBanana420/fm26-editing)**: Paused leisure project: a small macOS live memory editor for my own FM26 single-player career. Not maintained.  
   <sub>Python · updated 2026-12-06</sub>
 - **[jobright-outreach-agent](https://github.com/RottenBanana420/jobright-outreach-agent)**: Claude Code agent that drafts personalized follow-up emails for the jobs you applied to on Jobright, and sends only the ones you approve  
