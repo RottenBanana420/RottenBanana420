@@ -18,7 +18,7 @@ Make the profile self-updating and tidy:
 - Profile setting "Private contributions" must be on (Profile > Contribution settings).
 - Activity feed: jamesgeorge007/github-activity-readme, public events only.
 - Project list: small Python script plus an Action that rewrites a marked block in README.md.
-- Company work (menu-optimization) will move to the company GitHub. It may not count on this profile if the org blocks personal tokens.
+- Company work will move to the company GitHub. It may not count on this profile if the org blocks personal tokens.
 
 ## Status
 
