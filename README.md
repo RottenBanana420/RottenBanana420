@@ -15,6 +15,10 @@ I work on machine learning, data engineering and agent tools, mostly in Python. 
 ## Projects
 
 <!-- PROJECTS:START -->
+- **[rag-pipeline-failure-forensics](https://github.com/RottenBanana420/rag-pipeline-failure-forensics)**: RAG pipeline that traces every step and works backward from a bad answer to find the step that caused it  
+  <sub>Python · updated 2026-12-30</sub>
+- **[ml-crop-recommendation-system](https://github.com/RottenBanana420/ml-crop-recommendation-system)**: Flask web app and JSON API that recommends a crop from soil and weather readings, using Random Forest and XGBoost  
+  <sub>Python · updated 2026-12-30</sub>
 - **[adaptive-learning-tutor](https://github.com/RottenBanana420/adaptive-learning-tutor)**: Agent skill that teaches at the depth you ask for: direct answers, structured study, quizzes and resumable progress  
   <sub>updated 2026-12-13</sub>
 - **[fm26-editing](https://github.com/RottenBanana420/fm26-editing)**: Paused leisure project: a small macOS live memory editor for my own FM26 single-player career. Not maintained.  
@@ -23,10 +27,6 @@ I work on machine learning, data engineering and agent tools, mostly in Python. 
   <sub>Python · updated 2026-11-14</sub>
 - **[hermes-crunch-radar](https://github.com/RottenBanana420/hermes-crunch-radar)**: Crunch Radar: a Hermes skill that tells students when to start, warns about crunch weeks, tracks grace days and learns estimate bias  
   <sub>Python · updated 2026-11-07</sub>
-- **[rag-pipeline-failure-forensics](https://github.com/RottenBanana420/rag-pipeline-failure-forensics)**: Production-grade RAG system with built-in observability and backward root-cause failure analysis  
-  <sub>Python · updated 2026-07-22</sub>
-- **[ml-crop-recommendation-system](https://github.com/RottenBanana420/ml-crop-recommendation-system)**: Data-driven agricultural advisor predicting optimal crops with >95% accuracy  
-  <sub>Python · updated 2025-11-28</sub>
 <!-- PROJECTS:END -->
 
 ## Recent activity
