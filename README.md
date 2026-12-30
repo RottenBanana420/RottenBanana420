@@ -32,12 +32,12 @@ I work on machine learning, data engineering and agent tools, mostly in Python. 
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#32](https://github.com/RottenBanana420/jobright-outreach-agent/issues/32) in [RottenBanana420/jobright-outreach-agent](https://github.com/RottenBanana420/jobright-outreach-agent)
-2. ❗ Opened issue [#32](https://github.com/RottenBanana420/jobright-outreach-agent/issues/32) in [RottenBanana420/jobright-outreach-agent](https://github.com/RottenBanana420/jobright-outreach-agent)
-3. ℹ️ Labeled issue [#31](https://github.com/RottenBanana420/jobright-outreach-agent/issues/31) in [RottenBanana420/jobright-outreach-agent](https://github.com/RottenBanana420/jobright-outreach-agent)
-4. ℹ️ Labeled issue [#31](https://github.com/RottenBanana420/jobright-outreach-agent/issues/31) in [RottenBanana420/jobright-outreach-agent](https://github.com/RottenBanana420/jobright-outreach-agent)
-5. ❗ Opened issue [#31](https://github.com/RottenBanana420/jobright-outreach-agent/issues/31) in [RottenBanana420/jobright-outreach-agent](https://github.com/RottenBanana420/jobright-outreach-agent)
-6. 🎉 Merged PR [#30](https://github.com/RottenBanana420/jobright-outreach-agent/pull/30) in [RottenBanana420/jobright-outreach-agent](https://github.com/RottenBanana420/jobright-outreach-agent)
+1. 🎉 Merged PR [#3](https://github.com/RottenBanana420/rag-pipeline-failure-forensics/pull/3) in [RottenBanana420/rag-pipeline-failure-forensics](https://github.com/RottenBanana420/rag-pipeline-failure-forensics)
+2. 💪 Opened PR [#3](https://github.com/RottenBanana420/rag-pipeline-failure-forensics/pull/3) in [RottenBanana420/rag-pipeline-failure-forensics](https://github.com/RottenBanana420/rag-pipeline-failure-forensics)
+3. 🎉 Merged PR [#3](https://github.com/RottenBanana420/ml-crop-recommendation-system/pull/3) in [RottenBanana420/ml-crop-recommendation-system](https://github.com/RottenBanana420/ml-crop-recommendation-system)
+4. 💪 Opened PR [#3](https://github.com/RottenBanana420/ml-crop-recommendation-system/pull/3) in [RottenBanana420/ml-crop-recommendation-system](https://github.com/RottenBanana420/ml-crop-recommendation-system)
+5. 🎉 Merged PR [#3](https://github.com/RottenBanana420/RottenBanana420/pull/3) in [RottenBanana420/RottenBanana420](https://github.com/RottenBanana420/RottenBanana420)
+6. 💪 Opened PR [#3](https://github.com/RottenBanana420/RottenBanana420/pull/3) in [RottenBanana420/RottenBanana420](https://github.com/RottenBanana420/RottenBanana420)
 <!--END_SECTION:activity-->
 
 ## GitHub stats
